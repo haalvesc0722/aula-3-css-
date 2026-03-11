@@ -1,0 +1,56 @@
+/*remove margens padrão do navegador*/
+@import url('https//:fonts.googleapis.comcss2?family=Poppins:wght@300;400;500;700;800&display=swap');
+* {
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif
+}
+body{
+    display:flex;
+     justify-content: center;
+     align-items: center;
+     min-height:100vh;
+     background:#7f8dad;
+/* fundo agora com um tom de marrom claro para aparecer no app da padaria*/
+}
+.container{
+   display:flex;
+   justify-content: center;
+   align-items: center;
+   flex-wrap: wrap;
+    max-width: 1200px;
+}
+.container.card{
+    position: relative;
+    width:320px;
+    height:440px;
+    /*Sombras ajustadas para um brilho
+    sutil azulado*/
+    box-shadow:inset: 5px 5px 5px rgba(0, 0, 0, 0, 4),inset -5px -5px 15px rgba(255, 255, 255, 0.05),5px 5px 15px rgba(0, 0, 0, 0.5);
+border-radius: 15px;
+margin:30px;
+
+}
+.container .card .box {
+    position:absolute;
+    top:20px;
+    left:20px;
+    right:20px;
+    bottom:20px;
+    background:#c687e4 /*Fundo interno um pouco mais claro que o body*/
+    border: 1px solid #222;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition:0,5;
+
+
+}
+.container.card:hover .box{
+    transform:translateY(-50px);
+    background: linear-gradient(45deg, #8e2de2, #4a00e0);
+    box-shadow:0 15px 35px rgba(142,45,226,0.4);
+    
+}
+
